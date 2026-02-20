@@ -12,7 +12,6 @@ img {
 .episodeWrapper {
     display: flex;
     flex-direction: column;
-    gap: 6px;
     height: 160px;
     overflow-y: auto;
     margin-top: 8px;
@@ -24,9 +23,13 @@ img {
     padding: 4px;
     box-sizing: border-box;
 }
-.episodeListItem:hover {
-    background-color: #f8f9fa;
+.episodeListItem:nth-child(2n){
+    background-color: #e2e2ff;
 }
+.episodeListItem:hover {
+    background-color: #52447326;
+}
+
 
 .listItem {
     display: flex;
