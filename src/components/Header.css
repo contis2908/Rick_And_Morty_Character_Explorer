@@ -1,0 +1,27 @@
+.headerWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.headerContent {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 16px;
+}
+.inputWrapper {
+    flex: 1;
+}
+.iconArrowDown {
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+.hidden {
+    display: none;
+}
+.flexRow {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+}

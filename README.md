@@ -111,19 +111,21 @@ Please fill these out before submitting.
 
 **1. What trade-offs did you make and why?**
 
-Your answer here
+Time range to filter characters by creation date.
+Style library for easier flex.
 
 **2. If the character list had 10,000 items on one page, how would you keep the UI responsive?**
 
-Your answer here
+Make the list wrap as already implemented and lazy load the next badge of characters on a certain scroll limit.
 
 **3. If the API supported creating new characters (POST), how would you design the form and handle validation, optimistic updates, and error states?**
 
-Your answer here
+I would build it similar to the filter mask i have implemented. However input validation errors should be displayed in a popup.(Mantine Dialog)
 
 **4. What's one thing you'd add or refactor given another few hours?**
 
-Your answer here
+Reflect filters and page in the URL.
+Add TailwindCss
 
 ---
 

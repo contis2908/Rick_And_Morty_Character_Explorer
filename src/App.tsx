@@ -1,19 +1,17 @@
-import "./App.css";
+import '@mantine/core/styles.css';
+import { createTheme, MantineProvider } from '@mantine/core';
+import Main from "./components/Main.tsx"
+
+const theme = createTheme({
+  fontFamily: 'Open Sans, sans-serif',
+  primaryColor: 'cyan',
+});
 
 function App() {
   return (
-    <div className="app">
-      <header>
-        <h1>Rick and Morty Explorer</h1>
-      </header>
-      <main>
-        {/* TODO: Build your character explorer here */}
-        <p>
-          Start by reading the README and exploring the types in{" "}
-          <code>src/types/index.ts</code>
-        </p>
-      </main>
-    </div>
+    <MantineProvider theme={theme}>
+      <Main></Main>
+    </MantineProvider>
   );
 }
 

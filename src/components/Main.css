@@ -1,0 +1,50 @@
+.app {
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+label {
+    font-size: 13px;
+}
+.hidden {
+    display: none;
+}
+header {
+    background-color: rgb(182, 176, 221);
+    padding: 16px;
+    box-sizing: border-box;
+    border-radius: 4px 4px 0 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0px 3px 5px rgba(161, 158, 205, 0.641);
+}
+main {
+    padding: 16px;
+    background-color: rgb(211, 211, 242);
+    box-sizing: border-box;
+    border-radius: 0 0 4px 4px
+}
+.flexWrapper {
+    max-width: 1250px;
+    margin: auto;
+}
+.noData {
+    align-self: center;
+    display: block;
+    width: 100%;
+    text-align: center;
+}
+.pagination {
+    margin-top: 32px;
+    display: flex;
+    justify-content: center;
+}
+.error {
+    color: red;
+    align-self: center;
+    background-color: #fff;
+    padding: 16px;
+    border-radius: 4px;
+    text-align: center;
+}

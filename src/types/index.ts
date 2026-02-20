@@ -48,10 +48,11 @@ export interface PaginationInfo {
 
 export interface CharacterFilters {
   name?: string;
-  status?: CharacterStatus | "";
-  gender?: CharacterGender | "";
+  status?: CharacterStatus | string;
+  gender?: CharacterGender | string;
   species?: string;
   page?: number;
+  episodes?: string[];
 }
 
 export interface DateRange {

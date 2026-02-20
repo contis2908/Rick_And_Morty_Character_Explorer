@@ -1,0 +1,31 @@
+.customCardWrapper {
+    width: 300px;
+    min-height: 334px;
+    cursor: pointer;
+}
+label {
+    font-weight: bold;
+}
+.ellipsis {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    display: block;
+    width: 200px;
+}
+.listItem {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 4px;
+    font-size: 15px;
+}
+.headerGroup {
+    position: relative;
+}
+.iconHeart {
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    cursor: pointer;
+}
